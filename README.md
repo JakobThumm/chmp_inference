@@ -75,6 +75,9 @@ Publishes (`uq_msgs`):
 Subscribes (RGB-D mode): compressed color + depth streams and `CameraInfo` (intrinsics),
 plus TF for the camera-to-world transform.
 
+The published arrays are flattened. See [docs/consuming_messages.md](docs/consuming_messages.md)
+for field shapes, a runnable subscriber that reshapes them, and `rgbd` vs `stereo` mode guidance.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
