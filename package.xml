@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>chmp_inference</name>
+  <version>0.1.0</version>
+  <description>ROS2 nodes for real-time human pose estimation and motion prediction with uncertainty quantification on streamed RGB-D images.</description>
+  <maintainer email="jakob.thumm@web.de">Jakob Thumm</maintainer>
+  <license>MIT</license>
+
+  <!-- Build dependencies -->
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <!-- Runtime dependencies -->
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>message_filters</depend>
+  <depend>tf2_ros</depend>
+  <depend>uq_msgs</depend>
+
+  <!-- NOTE: the nodes also import the core Python library
+       `conformal_human_motion_prediction`. It has no rosdistro key, so it is NOT listed
+       as a ROS dependency (that would break `rosdep install`). It is installed via
+       `pip install -e` by chmp_workspace into the same Python env. See README. -->
+
+  <!-- Testing dependencies -->
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
